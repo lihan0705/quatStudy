@@ -1,0 +1,410 @@
+{
+  "source": "itick",
+  "universe": "data/股票样本.xlsx",
+  "date": "20260616",
+  "requested_stock_count": 100,
+  "requested_types": [
+    "depth",
+    "tick"
+  ],
+  "base_url": "https://api0.itick.org",
+  "depth_row_count": 680,
+  "tick_row_count": 67,
+  "failure_count": 65,
+  "failures": [
+    {
+      "kind": "tick",
+      "stock_code": "603773.SH",
+      "stock_name": "沃格光电",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603007.SH",
+      "stock_name": "顺景科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603007.SH",
+      "stock_name": "顺景科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600152.SH",
+      "stock_name": "维科技术",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600152.SH",
+      "stock_name": "维科技术",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600156.SH",
+      "stock_name": "华升股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600208.SH",
+      "stock_name": "衢州发展",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600719.SH",
+      "stock_name": "大连热电",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600719.SH",
+      "stock_name": "大连热电",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600726.SH",
+      "stock_name": "华电能源",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600726.SH",
+      "stock_name": "华电能源",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600589.SH",
+      "stock_name": "大位科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600589.SH",
+      "stock_name": "大位科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603095.SH",
+      "stock_name": "越剑智能",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603095.SH",
+      "stock_name": "越剑智能",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600578.SH",
+      "stock_name": "京能电力",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600578.SH",
+      "stock_name": "京能电力",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600903.SH",
+      "stock_name": "贵州燃气",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600903.SH",
+      "stock_name": "贵州燃气",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603435.SH",
+      "stock_name": "嘉德利",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603435.SH",
+      "stock_name": "嘉德利",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600736.SH",
+      "stock_name": "苏州高新",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600736.SH",
+      "stock_name": "苏州高新",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "605389.SH",
+      "stock_name": "长龄液压",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "605389.SH",
+      "stock_name": "长龄液压",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "605366.SH",
+      "stock_name": "宏柏新材",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "605366.SH",
+      "stock_name": "宏柏新材",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "605299.SH",
+      "stock_name": "舒华体育",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "605299.SH",
+      "stock_name": "舒华体育",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600330.SH",
+      "stock_name": "天通股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600330.SH",
+      "stock_name": "天通股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603005.SH",
+      "stock_name": "晶方科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603005.SH",
+      "stock_name": "晶方科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603721.SH",
+      "stock_name": "中广天择",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603721.SH",
+      "stock_name": "中广天择",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "688509.SH",
+      "stock_name": "正元地信",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "688509.SH",
+      "stock_name": "正元地信",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "605066.SH",
+      "stock_name": "天正电气",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "605066.SH",
+      "stock_name": "天正电气",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600203.SH",
+      "stock_name": "福日电子",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600203.SH",
+      "stock_name": "福日电子",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600127.SH",
+      "stock_name": "金健米业",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600127.SH",
+      "stock_name": "金健米业",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600448.SH",
+      "stock_name": "华纺股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600448.SH",
+      "stock_name": "华纺股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600479.SH",
+      "stock_name": "千金药业",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600479.SH",
+      "stock_name": "千金药业",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "601999.SH",
+      "stock_name": "出版传媒",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "601999.SH",
+      "stock_name": "出版传媒",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603028.SH",
+      "stock_name": "赛福天",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603028.SH",
+      "stock_name": "赛福天",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "603075.SH",
+      "stock_name": "热威股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "603075.SH",
+      "stock_name": "热威股份",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600161.SH",
+      "stock_name": "天坛生物",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600161.SH",
+      "stock_name": "天坛生物",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "601117.SH",
+      "stock_name": "中国化学",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "601117.SH",
+      "stock_name": "中国化学",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "600009.SH",
+      "stock_name": "上海机场",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "600009.SH",
+      "stock_name": "上海机场",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "688008.SH",
+      "stock_name": "澜起科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "688008.SH",
+      "stock_name": "澜起科技",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "601328.SH",
+      "stock_name": "交通银行",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "601328.SH",
+      "stock_name": "交通银行",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "depth",
+      "stock_code": "601939.SH",
+      "stock_name": "建设银行",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "kind": "tick",
+      "stock_code": "601939.SH",
+      "stock_name": "建设银行",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    }
+  ],
+  "depth_csv": "data/itick_20260616_sleep5/itick_depth_20260616.csv",
+  "tick_csv": "data/itick_20260616_sleep5/itick_tick_20260616.csv",
+  "raw_jsonl": "data/itick_20260616_sleep5/itick_raw_20260616.jsonl",
+  "note": "iTick REST depth/tick fetches current snapshots. It is not a full-day historical Level-2 replay unless the provider account exposes that separately."
+}

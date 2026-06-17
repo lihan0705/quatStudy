@@ -50,6 +50,10 @@ FUND_FLOW_FIELDS = [
 ]
 
 
+def default_trade_date(now_factory=datetime.now) -> str:
+    return now_factory(ZoneInfo("Asia/Shanghai")).strftime("%Y%m%d")
+
+
 def load_stock_universe(path: Path) -> list[dict[str, str]]:
     rows = _read_xlsx_first_sheet(path)
     stocks = []
@@ -214,13 +218,13 @@ def _server_time(values: list[str]) -> str:
     return ""
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--universe", default="data/股票样本.xlsx")
-    parser.add_argument("--date", default=datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y%m%d"))
+    parser.add_argument("--date", default=default_trade_date())
     parser.add_argument("--out-dir", default="data/market")
     parser.add_argument("--include-fund-flow", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     stocks = load_stock_universe(Path(args.universe))
     codes = [stock["stock_code"] for stock in stocks]

@@ -2,4 +2,16 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Generated runtime outputs.
 outputs/*.tmp
+outputs/features_daily.csv
+
+# Vendor/runtime market data can be regenerated and is often large.
+data/market/
+data/itick/
+data/itick_sleep2/
+
+# Keep submission packages local by default; commit selected CSV/README only when needed.
+outputs/submissions/*/submit.zip
+outputs/submissions/*/submission_evidence_*.json

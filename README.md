@@ -1,31 +1,62 @@
 # quat
 
-AFAC2026 赛题一数据分析、特征工程和首版提交工具。
+AFAC2026 赛题一最小提交仓库。
 
-## 环境
+## Kept Files
+
+```text
+data/
+  AFAC2026赛题一训练数据.xlsx        # 官方样例，不修改
+  股票样本.xlsx                     # 100 支目标股票池
+  赛题一A榜提交样例/                # 官方提交格式参考
+  market/tencent_quotes_20260616.csv
+  market/tencent_quotes_20260616.raw.txt
+  market/fetch_meta_20260616.json
+  itick_20260616_sleep5/
+
+src/
+  etl_features.py                  # xlsx 读取/样例特征工具，被其他脚本依赖
+  fetch_market_data.py             # 腾讯行情抓取
+  fetch_today_data.py              # 腾讯行情入口
+  fetch_itick_today_data.py         # iTick depth/tick 快照抓取
+  generate_submission.py           # 生成官方格式提交包
+
+outputs/submissions/20260616/
+  pattern_reco.csv
+  predict_result.csv
+  submit.zip
+  README.md
+```
+
+## Regenerate Submission
 
 ```bash
-uv run python -m unittest
+uv run python -m src.generate_submission --date 20260616 --itick-dir data/itick_20260616_sleep5
 ```
 
-## 当前结论
-
-本地样例 Excel 没有真值标签列。`pattern_type`、`capital_type`、`capital_intention` 只出现在提交样例 CSV 中，不能视为 `603997.SH` 的训练真值。
-
-## 项目级 Skill
-
-赛题专用分析 skill 放在：
+输出：
 
 ```text
-skills/stock-behavior-analysis/SKILL.md
+outputs/submissions/20260616/submit.zip
 ```
 
-用于 Level-2 微观结构特征、游资/量化识别、资金意图判断和 A榜/B榜提交文件生成。
+## Refresh Data
 
-A 股数据源工具 skill 放在：
+腾讯行情：
 
-```text
-skills/a-stock-data/SKILL.md
+```bash
+uv run python -m src.fetch_today_data --date 20260616
 ```
 
-用于获取/参考行情、盘口、逐笔成交、资金流、龙虎榜、公告、研报等 A 股数据接口。当前项目里它主要作为数据获取和外部信息补充层，最终比赛标签判断仍以 `stock-behavior-analysis` 为准。
+iTick 快照：
+
+```bash
+ITICK_API_TOKEN=your_token uv run python -m src.fetch_itick_today_data \
+  --date 20260616 \
+  --out-dir data/itick_20260616_sleep5 \
+  --sleep 5
+```
+
+## Caveat
+
+iTick REST 是抓取时刻的盘口/tick 快照，不是全天历史 Level-2 回放。当前提交是可上传的启发式 baseline，不是最终模型。
