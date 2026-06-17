@@ -1,0 +1,9 @@
+{
+  "source": "tencent_quote",
+  "universe": "data/股票样本.xlsx",
+  "requested_count": 100,
+  "received_count": 100,
+  "date": "20260617",
+  "csv": "data/market/tencent_quotes_20260617.csv",
+  "raw": "data/market/tencent_quotes_20260617.raw.txt"
+}
